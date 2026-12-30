@@ -215,3 +215,7 @@ This training initiative is officially coordinated, hosted, and supported under 
   <sub>© 2026 Instructional Team & Partner Institutions. All rights reserved.</sub>
 </div>
 ```
+
+---
+
+⭐ Star this repo if you found it useful! 🐛 Found a bug? [Report it here](https://github.com/RobinaMirbahar/ai-administrator-caravan-2026/issues) · 🍌 Check out the new Nano Banana project: [embroidery-samurai-nano-banana-veo](https://github.com/RobinaMirbahar/embroidery-samurai-nano-banana-veo)
